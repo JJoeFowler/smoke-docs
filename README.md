@@ -1,10 +1,8 @@
 # smoke-docs
 
-Throwaway smoke test for repo-template, as a documentation repository.
+A throwaway documentation repository, made from repo-template before its first release to check that the CI every repository gets behaves on GitHub. It will be archived once the checks are done.
 
 This repository is written mainly for the AI assistants the maintainer works with, so they can be caught up from it instead of from scratch, and for anyone else following the work. Everything it holds is in [content/](content/), and this README is the index: it lists every file there, with what it's about.
-
-> **Fill this README in**, then delete this note: replace the line above with what the work is, keep the index below current with every commit, and add a short "Where things stand" section if readers need one.
 
 ## How to use this repository (for AI sessions)
 
